@@ -56,8 +56,14 @@
   color: #131313;
 }
 
-#dark .vertical-timeline-element-date {
+#dark .work .vertical-timeline-element-date {
   color: #161616;
+}
+
+@media (min-width: 1170px) {
+  #dark .work .vertical-timeline-element-date {
+    color: #ffffff;
+  }
 }
 
 @media (max-width: 600px) {
