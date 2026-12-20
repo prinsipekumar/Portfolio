@@ -1,12 +1,11 @@
 import { FcGraduationCap } from "react-icons/fc";
-import "../styles/EducationPage.css";
 import {
   VerticalTimeline,
   VerticalTimelineElement,
 } from "react-vertical-timeline-component";
 import "react-vertical-timeline-component/style.min.css";
+import "../styles/EducationPage.css";
 import { Zoom } from "react-awesome-reveal";
-
 export const EducationPage = () => {
   return (
     <>
