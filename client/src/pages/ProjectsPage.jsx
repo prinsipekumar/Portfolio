@@ -27,7 +27,7 @@ const ProjectsPage = () => {
           solutions that enhance user experience.
         </p>
         <div className="row" id="ads">
-          <div className="col-md-12 col-xl-6 mb-4 col-xxl-4">
+          <div className="col-md-12 col-xl-6 col-xxl-4">
             <div className="card rounded">
               <div className="card-image">
                 <span className="card-notify-badge">Full-Stack</span>

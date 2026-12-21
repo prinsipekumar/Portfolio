@@ -36,6 +36,10 @@
   width: 100%;
 }
 
+.project .card {
+  margin-bottom: 30px;
+}
+
 .card-detail-bagde {
   background-color: #746a58;
   text-align: center;
@@ -99,7 +103,7 @@ a.btn-demo:hover {
 /* DARK MODE */
 
 #dark .project hr,
-h2 {
+#dark .project h2 {
   color: #14b8a6;
 }
 
